@@ -1,0 +1,40 @@
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  width: 100%;
+  max-width: 28rem;
+  margin: 0 auto;
+}
+
+.label {
+  color: #e2e8f0;
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 1.25rem;
+  line-height: 1.5;
+}
+
+.input {
+  width: 100%;
+  border: 1px solid #c9a35a;
+  border-radius: 0.5rem;
+  padding: 0.875rem 1rem;
+  background-color: #1a2640;
+  color: #e2e8f0;
+  font: inherit;
+}
+
+.input::placeholder {
+  color: #a4afc4;
+}
+
+.input:focus-visible {
+  outline: 2px solid #e8c87a;
+  outline-offset: 3px;
+}
+
+.hint {
+  color: #c8cfe0;
+  font-size: 0.875rem;
+  line-height: 1.5;
+}

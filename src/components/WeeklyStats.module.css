@@ -1,0 +1,54 @@
+.container {
+  width: 100%;
+  max-width: 36rem;
+  margin: 3rem auto 0;
+  padding: 1.5rem 0;
+  text-align: center;
+}
+
+.title {
+  color: #e2e8f0;
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 1.5rem;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+.chart {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-top: 1.5rem;
+  list-style: none;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 7rem 1fr;
+  align-items: center;
+  gap: 1rem;
+}
+
+.day {
+  color: #c8cfe0;
+  font-size: 0.875rem;
+  text-align: right;
+}
+
+.bar {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  min-width: 2.5rem;
+  height: 2.25rem;
+  padding: 0 1rem;
+  background-color: #e8c87a;
+  transition: width 0.3s ease;
+}
+
+.value {
+  color: #ffffff;
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1;
+}
